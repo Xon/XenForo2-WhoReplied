@@ -1,0 +1,1 @@
+Leave the reply count blank in thread lists when a thread has no replies.
